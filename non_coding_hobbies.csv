@@ -1,0 +1,41 @@
+hobby_id,hobby_name,category,setting,difficulty,starter_cost_inr,weekly_hours,social_style,physical_effort,description
+HOB-001,Urban Balcony Gardening,Outdoor & Nature,Indoor / Balcony,Beginner,800,3,Solo,Low,"Herbs, succulents, and leafy greens in small pots"
+HOB-002,Watercolor Sketching,Arts & Crafts,Indoor / Outdoor,Beginner,650,4,Solo,Low,"Loose landscapes, cafes, and travel postcards"
+HOB-003,Origami Paper Folding,Arts & Crafts,Indoor,Beginner,150,2,Solo,Low,"Geometric models, cranes, and modular boxes"
+HOB-004,Calligraphy & Brush Lettering,Arts & Crafts,Indoor,Beginner,450,3,Solo,Low,"Hand-lettered quotes, envelopes, and journals"
+HOB-005,Clay Pottery & Hand-Building,Arts & Crafts,Indoor,Intermediate,1200,4,Solo or Group,Medium,"Pinch pots, mugs, and trinket trays with air-dry or kiln clay"
+HOB-006,Embroidery & Cross-Stitch,Textiles,Indoor,Beginner,500,4,Solo,Low,Floral patterns and patches on tote bags or hoops
+HOB-007,Crochet,Textiles,Indoor,Beginner,550,5,Solo,Low,"Coasters, keychains, scarves, and plush toys"
+HOB-008,Sourdough & Artisan Baking,Food & Drink,Indoor,Intermediate,700,5,Solo,Medium,"Naturally leavened loaves, focaccia, and buns"
+HOB-009,Filter Coffee Brewing,Food & Drink,Indoor,Beginner,900,2,Solo or Social,Low,"South Indian decoction, pour-over, and AeroPress experiments"
+HOB-010,Home Fermentation,Food & Drink,Indoor,Intermediate,400,2,Solo,Low,"Pickled vegetables, kimchi, and spiced buttermilk blends"
+HOB-011,Street & Phone Photography,Visual Media,Outdoor,Beginner,0,4,Solo or Group,Medium,Morning light walks capturing architecture and daily life
+HOB-012,Birdwatching,Outdoor & Nature,Outdoor,Beginner,1800,4,Solo or Group,Medium,Spotting resident and migratory birds in parks and wetlands
+HOB-013,Stargazing & Astronomy,Outdoor & Nature,Outdoor,Beginner,0,3,Solo or Group,Low,"Tracking constellations, moon phases, and meteor showers"
+HOB-014,Terrarium Building,Outdoor & Nature,Indoor,Beginner,750,2,Solo,Low,"Closed glass jars layered with pebbles, charcoal, and moss"
+HOB-015,Bonsai Care,Outdoor & Nature,Outdoor,Advanced,1500,3,Solo,Low,Pruning and wiring miniature ficus or bougainvillea trees
+HOB-016,Ukulele Playing,Music,Indoor,Beginner,2500,4,Solo or Group,Low,Learning four-chord songs and fingerpicking patterns
+HOB-017,Kalimba (Thumb Piano),Music,Indoor,Beginner,1100,2,Solo,Low,Calming acoustic melodies read from simple number tabs
+HOB-018,Vinyl & Music Journaling,Music,Indoor,Beginner,300,3,Solo,Low,Listening to full albums and logging notes on mood and production
+HOB-019,Chess Strategy,Games & Puzzles,Indoor,Beginner,400,5,Pair or Club,Low,"Over-the-board tactics, endgame drills, and weekend club games"
+HOB-020,Jigsaw Puzzles,Games & Puzzles,Indoor,Beginner,600,4,Solo or Family,Low,500-to-1000-piece illustrated maps and art prints
+HOB-021,Speedcubing,Games & Puzzles,Indoor,Intermediate,450,3,Solo,Low,Memorizing layer algorithms to solve 3x3 cubes faster
+HOB-022,Modern Board Games,Games & Puzzles,Indoor,Beginner,1600,4,Group,Low,Cooperative and strategy tabletop nights with friends
+HOB-023,Wood Carving (Whittling),Making & Repair,Indoor / Outdoor,Intermediate,1100,3,Solo,Medium,Shaping basswood spoons and small figures with a carving knife
+HOB-024,Leathercraft,Making & Repair,Indoor,Intermediate,1900,4,Solo,Medium,"Hand-stitching cardholders, bookmarks, and key fobs"
+HOB-025,Candle Making,Making & Repair,Indoor,Beginner,850,3,Solo,Low,Pouring soy wax candles scented with essential oils
+HOB-026,Bookbinding,Making & Repair,Indoor,Intermediate,700,4,Solo,Low,Sewing blank notebooks with linen thread and board covers
+HOB-027,Morning Cycling,Fitness & Movement,Outdoor,Beginner,6500,5,Solo or Group,High,Early coastal or park rides for endurance and fresh air
+HOB-028,Bouldering & Indoor Climbing,Fitness & Movement,Indoor,Beginner,1200,4,Solo or Group,High,Short rope-free wall routes that combine balance and problem-solving
+HOB-029,Badminton,Fitness & Movement,Indoor / Outdoor,Beginner,900,4,Pair or Group,High,Fast singles or doubles rallies at local courts
+HOB-030,Tai Chi & Mobility Flow,Fitness & Movement,Indoor / Outdoor,Beginner,0,3,Solo or Group,Low,Slow breathing and joint-friendly standing sequences
+HOB-031,Fountain Pen Sketching & Inks,Arts & Crafts,Indoor,Beginner,800,3,Solo,Low,Testing shaded inks and fine nibs on fountain-pen-friendly paper
+HOB-032,Linocut Block Printing,Arts & Crafts,Indoor,Intermediate,950,4,Solo,Medium,Carving rubber stamps to print custom greeting cards and fabric
+HOB-033,Analog Film Photography,Visual Media,Outdoor,Intermediate,3500,3,Solo,Medium,Shooting 35mm rolls slowly and reviewing lab scans
+HOB-034,Fiction & Short Story Reading,Reading & Writing,Indoor,Beginner,350,5,Solo or Club,Low,Exploring translated novellas and swapping picks in a book club
+HOB-035,Travel Sketch Journaling,Reading & Writing,Outdoor,Beginner,500,3,Solo,Low,"Pairing ticket stubs, short notes, and quick pen drawings"
+HOB-036,Spice Blending & Regional Cooking,Food & Drink,Indoor,Beginner,600,4,Solo or Family,Medium,"Toasting whole spices for homemade podis, masalas, and chutneys"
+HOB-037,Macrame Wall Hangings,Textiles,Indoor,Beginner,550,3,Solo,Low,Knotting cotton cord into plant hangers and woven decor
+HOB-038,Kite Flying & Design,Outdoor & Nature,Outdoor,Beginner,300,2,Solo or Group,Medium,Building lightweight paper kites and testing wind balance
+HOB-039,Mechanical Watch Appreciation,Collecting & Craft,Indoor,Beginner,0,2,Solo or Group,Low,"Studying movement history, dial layouts, and strap swaps"
+HOB-040,Aquascaping (Planted Jar),Outdoor & Nature,Indoor,Intermediate,1400,3,Solo,Low,"Arranging driftwood, river stones, and aquatic plants in a nano tank"
